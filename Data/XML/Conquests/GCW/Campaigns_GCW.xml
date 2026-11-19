@@ -1,12 +1,12 @@
 <?xml version="1.0"?>
 <Campaigns>
-	<Campaign Name="Zaarin_Empire">
-		<Campaign_Set> Zaarin </Campaign_Set>
+	<Campaign Name="GCW_Empire">
+		<Campaign_Set> GCW </Campaign_Set>
 		<Sort_Order>1</Sort_Order>
 		<Tutorial>true</Tutorial>
 
-		<Text_ID> Zaarin Insurrection Campaign </Text_ID>
-		<Description_Text> TEXT_CAMPAIGN_DESCRIPTION_ZAARIN </Description_Text>
+		<Text_ID> GCW Campaign </Text_ID>
+		<Description_Text> TEXT_CAMPAIGN_DESCRIPTION_GCW </Description_Text>
 
 		<Camera_Shift_X> 40.0 </Camera_Shift_X>
 		<Camera_Shift_Y> 0.0 </Camera_Shift_Y>
@@ -432,8 +432,8 @@
 		<Starting_Active_Player> Empire </Starting_Active_Player>
 
 		<Story_Name>
-			Empire, Conquests\Zaarin\Story_Plots_Zaarin_Empire.xml,
-			Independent_Forces, Conquests\Zaarin\Story_Plots_Zaarin_Container.xml,
+			Empire, Conquests\GCW\Story_Plots_GCW_Empire.xml,
+			Independent_Forces, Conquests\GCW\Story_Plots_GCW_Container.xml,
 		</Story_Name>
 
 		<AI_Player_Control> Empire, SandboxHuman </AI_Player_Control>

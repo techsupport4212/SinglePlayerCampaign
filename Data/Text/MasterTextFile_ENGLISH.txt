@@ -689,7 +689,7 @@ TEXT_CAMPAIGN_DESCRIPTION_INSTANTACTION,Instantly build and battle with large, c
 TEXT_CAMPAIGN_DESCRIPTION_MAPTEST,4 planets; attack to test a map\n \n(Play as EMPIRE-slot faction)
 TEXT_CAMPAIGN_DESCRIPTION_MAPTEST_DEFEND,The AI will attack your planet immediately\n \n(Play as REBEL-slot faction)
 TEXT_CAMPAIGN_DESCRIPTION_SURVIVAL,See how long you can last while fighting off increasingly difficult waves of enemy forces. \n-----\nPlayable Factions: \n\n- New Republic\n\n- Galactic Empire\n\n- Hutt Cartels\n\n- Eriadu Authority\n\n- Greater Maldrood\n\n- Pentastar Alignment\n\n- Zsinj's Empire\n\n- Corporate Sector\n\n- Hapes Consortium\n\n- Empire of the Hand
-TEXT_CAMPAIGN_DESCRIPTION_ZAARIN,Grand Admiral Demetrius Zaarin, once entrusted with the future of Imperial starfighter design, has betrayed the Emperor and launched a sudden, calculated coup. His forces strike deep into loyalist territory, kidnapping Emperor Palpatine and seizing advanced prototypes in a bid to seize control of the Empire itself.Track down Zaarin’s hidden shipyards, recover stolen technology, and crush the traitor before his insurrection tears the Imperial Navy apart.
+TEXT_CAMPAIGN_DESCRIPTION_GCW,The Galactic Civil War has fractured the galaxy into rival powers. Build your forces, secure key worlds, and guide your faction through a campaign that can expand across multiple conflicts.
 TEXT_CAMPAIGN_DIFFICULTY,Difficulty:
 TEXT_CAMPAIGN_DIVIDER_BLANK,
 TEXT_CAMPAIGN_DIVIDER_DESCRIPTION_GAMEMODES,Extra game modes available below
@@ -1472,7 +1472,7 @@ TEXT_CONQUEST_THRAWN_TAKE_WAYLAND,Thrawn: Wayland has exceeded our hopes. It not
 TEXT_CONQUEST_WARLORDS_GE_INTRO_PESTAGE,Sate Pestage: The Rebels have been making inroads on our territory, and some of our own commanders have decided to abandon their duties, though they claim otherwise. I leave it to you to reunite my Empire. The Warlord filth are no different from the Rebels. Ensure the Empire is victorious on all fronts.
 TEXT_CONQUEST_WARLORDS_NR_INTRO_MOTHMA,Mon Mothma: The Emperor may be defeated, but our work is far from over. Many systems still remain under Imperial oppressors. Fortunately, the Imperials have begun infighting. We must take advantage of this opportunity.
 TEXT_CONQUEST_YZU_DEEPCORE_NH,Malfkla Yzu: It seems there's a new threat to worry about. Delvardus appears to have scraped together the resources for a Super Star Destroyer... somehow.
-TEXT_CONQUEST_ZAARIN_GE_INTRO, Lor
+TEXT_CONQUEST_GCW_GE_INTRO,Lord Vader: The Galactic Civil War has begun. Rival factions are moving against Imperial worlds, and the fate of the galaxy will be decided by the campaigns ahead.
 TEXT_CONQUEST_ZSINJ_CSA_INTRO_E1_2,Warlord Zsinj: More urgent matters on my other borders take my attention, but I have full confidence in your ability to handle this theater, commander.
 TEXT_CONQUEST_ZSINJ_HFZ_BREAKUP_NR,Han Solo: Great work kid, we've taken out Zsinj. Don't get too comfortable though, the Imperials have called off the truce and look like they're about ready to start fighting again.
 TEXT_CONQUEST_ZSINJ_HFZ_DEATH,Moff: Unfortunately sir, the death of our leader has sent our forces into disarray. The Corporate Sector has used the confusion to throw off our control. However, the Rebels and Ruling Council have once again begun fighting and ended their own alliance, so hope is not lost.

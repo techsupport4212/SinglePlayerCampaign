@@ -1,12 +1,12 @@
 ﻿SET_YOUR_GAME_LANGUAGE_TO_ENGLISH_IF_YOU_READ_THIS,TR Version: 3.5.1        GCW Version: 0.0
 STAT_REKLAM_COUNT,Fighter Recycling Facilities: %s
 TEXT_BUTTON_GALACTIC_CONQUEST,Play
-TEXT_CAMPAIGN_DESCRIPTION_ZAARIN,Grand Admiral Demetrius Zaarin, once entrusted with the future of Imperial starfighter design, has betrayed the Emperor and launched a sudden, calculated coup. His forces strike deep into loyalist territory, kidnapping Emperor Palpatine and seizing advanced prototypes in a bid to seize control of the Empire itself.Track down Zaarin’s hidden shipyards, recover stolen technology, and crush the traitor before his insurrection tears the Imperial Navy apart.
+TEXT_CAMPAIGN_DESCRIPTION_GCW,The Galactic Civil War has fractured the galaxy into rival powers. Build your forces, secure key worlds, and guide your faction through a campaign that can expand across multiple conflicts.
 TEXT_COMPANY_GARRISON_SITH_ACADEMY1,Dark Jedi: 4 / 2
 TEXT_COMPANY_GARRISON_SITH_ACADEMY2,Dark Sorcerer: 1 / 1
 TEXT_COMPANY_SITH_ACADEMY,Sith Academy
 TEXT_COMPANY_SITH_ACADEMY_DESCRIPTION,A place of twisted learning and brutal training, a Sith Academy trains and prepares Force sensitives in the teachings of the dark side. Trainees are taught to internalize teachings such as the Sith Code and the Siths place at the top of the galactic food chain. Sith Academies are dotted throughout the galaxy, with the most infamous being Korriban's.
-TEXT_CONQUEST_ZAARIN_GE_INTRO,Lord Vader: Zaarin's treachery is no longer in doubt. His corvettes have disabled my flagship, and I fear my master is in grave danger. I must reach Coruscant before he does.
+TEXT_CONQUEST_GCW_GE_INTRO,Lord Vader: The Galactic Civil War has begun. Rival factions are moving against Imperial worlds, and the fate of the galaxy will be decided by the campaigns ahead.
 TEXT_DISPLAY_REKLAM_PLANT,Fighter Reclamation Plant
 TEXT_DISPLAY_SHIPYARD0,Orbital Station
 TEXT_FACTION_KILLIK_HIVES,Dark Side Cultists

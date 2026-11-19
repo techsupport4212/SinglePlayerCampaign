@@ -1,5 +1,5 @@
 --*****************************************************
---******  Thrawn's Revenge: Zaarin Insurrection  ******
+--******  Thrawn's Revenge: Galactic Civil War  ******
 --*****************************************************
 
 require("PGStoryMode")

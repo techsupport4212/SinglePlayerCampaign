@@ -1,10 +1,10 @@
 <?xml version="1.0" ?>
 
 <Story_Mode_Plots>
-	<Lua_Script>GCPlayerAgnostic_Zaarin</Lua_Script>
+	<Lua_Script>GCPlayerAgnostic_GCW</Lua_Script>
 	<Active_Plot>Conquests\Player_Agnostic_Plot.xml</Active_Plot>
 
-	<Lua_Script>GC_MasterScript_Zaarin</Lua_Script>
+	<Lua_Script>GC_MasterScript_GCW</Lua_Script>
 	<Active_Plot>Conquests\Historical\Story_TR_Historicals_Generic_Container.xml</Active_Plot>
 
 	<Lua_Script>GCUtilityHandleClicks</Lua_Script>

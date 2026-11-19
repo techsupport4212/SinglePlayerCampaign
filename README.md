@@ -1,6 +1,6 @@
-# SinglePlayerCampaign
-Single Player Campaign for Thrawns Revenge, with a map progression system to move to the next campaign
+# Galactic Civil War
+Single-player campaigns for Thrawn's Revenge, with a map progression system to move to the next campaign.
 
 
-# WIP - Zaarin Insurrection
-    - Play through this campaign from the perspective of the Empire
+# WIP - GCW
+    - Play through campaigns set during the Galactic Civil War

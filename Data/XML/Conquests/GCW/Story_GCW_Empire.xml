@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <!--*************************************************************-->
-<!--********** CAMPAIGN: Zaarin Insurrection (Empire) ***********-->
+<!--********** CAMPAIGN: Galactic Civil War (Empire) ***********-->
 <!--*************************************************************-->
 <Story>
 	<!-- Empire Storyline -->
@@ -13,7 +13,7 @@
 	<Event Name="GE_Intro_Welcome">
 		<Event_Type>STORY_TRIGGER</Event_Type>
 		<Reward_Type>MULTIMEDIA</Reward_Type>
-		<Reward_Param1>TEXT_CONQUEST_ZAARIN_GE_INTRO</Reward_Param1>
+		<Reward_Param1>TEXT_CONQUEST_GCW_GE_INTRO</Reward_Param1>
 		<Reward_Param2>15</Reward_Param2>
 		<Reward_Param3 />
 		<Reward_Param4 />
@@ -29,7 +29,7 @@
 	<Event Name="GE_Intro_Dialog">
 		<Event_Type>STORY_ELAPSED</Event_Type>
 		<Event_Param1>15</Event_Param1>
-		<Story_Dialog>Dialog_Zaarin_Empire</Story_Dialog>
+		<Story_Dialog>Dialog_GCW_Empire</Story_Dialog>
 		<Story_Chapter>0</Story_Chapter>
 		<Story_Tag>Intro_Tag</Story_Tag>
 		<Prereq>GE_Intro_Welcome</Prereq>
