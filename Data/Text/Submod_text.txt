@@ -6,7 +6,10 @@ TEXT_COMPANY_GARRISON_SITH_ACADEMY1,Dark Jedi: 4 / 2
 TEXT_COMPANY_GARRISON_SITH_ACADEMY2,Dark Sorcerer: 1 / 1
 TEXT_COMPANY_SITH_ACADEMY,Sith Academy
 TEXT_COMPANY_SITH_ACADEMY_DESCRIPTION,A place of twisted learning and brutal training, a Sith Academy trains and prepares Force sensitives in the teachings of the dark side. Trainees are taught to internalize teachings such as the Sith Code and the Siths place at the top of the galactic food chain. Sith Academies are dotted throughout the galaxy, with the most infamous being Korriban's.
-TEXT_CONQUEST_GCW_GE_INTRO,Lord Vader: The Galactic Civil War has begun. Rival factions are moving against Imperial worlds, and the fate of the galaxy will be decided by the campaigns ahead.
+TEXT_CONQUEST_GCW_GE_INTRO,Lord Vader: The Galactic Civil War has begun. Rebel forces hold Kaikielius, within reach of our fleet at Ixtlar. Attack the system, destroy the Rebel fleet, and prepare to seize the planet.
+TEXT_CONQUEST_GCW_KAIKIELIUS_CONQUERED,Lord Vader: Kaikielius is under Imperial control. Establish a secure presence and prepare for our next campaign objective.
+TEXT_CONQUEST_GCW_KAIKIELIUS_GROUND_ORDER,Lord Vader: Rebel high command is on the surface. Find their command element and destroy it. Do not let them escape.
+TEXT_CONQUEST_GCW_KAIKIELIUS_SPACE_ORDER,Lord Vader: The Rebel fleet is engaging us at Kaikielius. Destroy it, then launch a ground assault to take the planet.
 TEXT_DISPLAY_REKLAM_PLANT,Fighter Reclamation Plant
 TEXT_DISPLAY_SHIPYARD0,Orbital Station
 TEXT_FACTION_KILLIK_HIVES,Dark Side Cultists

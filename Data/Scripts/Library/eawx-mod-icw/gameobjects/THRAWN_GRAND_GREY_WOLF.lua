@@ -15,5 +15,6 @@ return {
 	},
 	Native = "IMPERIAL",
 	FighterFlags = {"ISD"},
-	Scripts = {"multilayer", "fighter-spawn"}
+	Scripts = {"multilayer", "fighter-spawn", "persistent-damage-tactical"},
+	Flags = {DAMAGEINHERIT = "IMPERIAL_I_STAR_DESTROYER"}
 }

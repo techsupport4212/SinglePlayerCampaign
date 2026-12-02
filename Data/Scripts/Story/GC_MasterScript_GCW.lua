@@ -37,26 +37,6 @@ function State_Determine_Faction(message)
 		if p_empire.Is_Human() then
 			Story_Event("GE_STORY_START")
 		end
-        senate_planet = FindPlanet("Coruscant")
-        if senate_planet.Get_Owner() == p_senate then
-            spawn_list = {"Emperor_Palpatine_Team"}
-            SpawnList(spawn_list, senate_planet, p_senate, true, false)
-        end
-        empire_planet = FindPlanet("Parmel")
-        if empire_planet.Get_Owner() == p_empire then
-            spawn_list = {"Kuuztin_Couragous", "Thrawn_Commander_Stalwart", "Vader_Stealth_Team"}
-            SpawnList(spawn_list, empire_planet, p_empire, true, false)
-        end
-        sith_planet = FindPlanet("Korriban")
-        if sith_planet.Get_Owner() == p_sith then
-            spawn_list = {"Jedgar_Team", "Kadann_Team"}
-            SpawnList(spawn_list, sith_planet, p_sith, true, false)
-        end
-        zann_planet = FindPlanet("Axxila")
-        if zann_planet.Get_Owner() == p_zann then
-            spawn_list = {"Tyber_Zann_Merciless", "Urai_Fen_Team", "Sykes_EndofDays"}
-            SpawnList(spawn_list, zann_planet, p_zann, true, false)
-        end
 		--StoryUtil.RevealPlanet("CORUSCANT", false)
 		--StoryUtil.RevealPlanet("HYPORI", false)
 		--MissionUtil.EnableInvasion("HYPORI", false)
@@ -144,8 +124,13 @@ function State_Delayed_Initialize(message)
 			UnitUtil.SetLockList("Zsinj_Empire", ZANN_AVAILABLE_UNITS)
 			UnitUtil.SetLockList("Zsinj_Empire", ZANN_EXTRA_LOCKS, false)
 		end
+        empire_planet = FindPlanet("Kuat")
+        if empire_planet.Get_Owner() == p_empire then
+            spawn_list = {"Kuuztin_Couragous", "Thrawn_Grand_Grey_Wolf", "Vader_Stealth_Team"}
+            SpawnList(spawn_list, empire_planet, p_empire, true, false)
+        end
 		GlobalValue.Set("CUSTOM_LOADOUT","MIXED")
-		crossplot:publish("WARLORD_CHOICE_OPTION","ZAARIN_EMPIRE")
+		-- crossplot:publish("WARLORD_CHOICE_OPTION","ZAARIN_EMPIRE")
 		crossplot:publish("INITIALIZE_AI", "empty")
 	else
 		crossplot:update()

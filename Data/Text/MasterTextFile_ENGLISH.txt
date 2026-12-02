@@ -685,11 +685,11 @@ TEXT_CAMERA_RESET,Reset Camera
 TEXT_CAMERA_TETHER,Camera Tether
 TEXT_CAMPAIGN_DESCRIPTION_FULL_MAP,Contains all coded planets\n \n(Play as REBEL-slot faction)
 TEXT_CAMPAIGN_DESCRIPTION_GCMENU,Click "Start Game" below to enter the single-player Galactic Conquest menu.
+TEXT_CAMPAIGN_DESCRIPTION_GCW,The Galactic Civil War has fractured the galaxy into rival powers. Build your forces, secure key worlds, and guide your faction through a campaign that can expand across multiple conflicts.
 TEXT_CAMPAIGN_DESCRIPTION_INSTANTACTION,Instantly build and battle with large, custom fleets of whatever size you like, for whichever factions you like. \n-----\nPlayable Factions: \n\n- New Republic\n\n- Galactic Empire\n\n- Hutt Cartels\n\n- Eriadu Authority\n\n- Greater Maldrood\n\n- Pentastar Alignment\n\n- Zsinj's Empire\n\n- Corporate Sector\n\n- Hapes Consortium\n\n- Empire of the Hand
 TEXT_CAMPAIGN_DESCRIPTION_MAPTEST,4 planets; attack to test a map\n \n(Play as EMPIRE-slot faction)
 TEXT_CAMPAIGN_DESCRIPTION_MAPTEST_DEFEND,The AI will attack your planet immediately\n \n(Play as REBEL-slot faction)
 TEXT_CAMPAIGN_DESCRIPTION_SURVIVAL,See how long you can last while fighting off increasingly difficult waves of enemy forces. \n-----\nPlayable Factions: \n\n- New Republic\n\n- Galactic Empire\n\n- Hutt Cartels\n\n- Eriadu Authority\n\n- Greater Maldrood\n\n- Pentastar Alignment\n\n- Zsinj's Empire\n\n- Corporate Sector\n\n- Hapes Consortium\n\n- Empire of the Hand
-TEXT_CAMPAIGN_DESCRIPTION_GCW,The Galactic Civil War has fractured the galaxy into rival powers. Build your forces, secure key worlds, and guide your faction through a campaign that can expand across multiple conflicts.
 TEXT_CAMPAIGN_DIFFICULTY,Difficulty:
 TEXT_CAMPAIGN_DIVIDER_BLANK,
 TEXT_CAMPAIGN_DIVIDER_DESCRIPTION_GAMEMODES,Extra game modes available below
@@ -1187,6 +1187,10 @@ TEXT_CONQUEST_FIP_GE_ROGRISS_DEATH,Gilad Pellaeon: So die traitors. Goodbye, Ter
 TEXT_CONQUEST_FIP_NR_DAALA_DEATH,Gial Ackbar: Intelligence reports that Scylla's wreckage wasn't found after the battle. Perhaps Daala has cheated death once more. If she comes back, we will defeat her again; as many times as it takes.
 TEXT_CONQUEST_FIP_NR_GUARDIAN,Gial Ackbar: I've ordered General Antilles and Lusankya to stay back and guard the Trans-Hydian. As for myself, Guardian is still in need of repairs at the Bilbringi shipyards. Once she's combat-ready, I will take command personally.
 TEXT_CONQUEST_FIP_NR_INTRO,Gial Ackbar: We're under attack on two fronts, Commander. Pellaeon has launched an attack on the Orinda front while Daala strikes from the Deep Core. This unprovoked attack has proved to the Senate that the Empire isn't ready for peace. We've been ordered to repel this invasion and then make a counteroffensive. If this was Pellaeon's idea, he has surely gone mad.
+TEXT_CONQUEST_GCW_GE_INTRO,Lord Vader: The Galactic Civil War has begun. Rebel forces hold Kaikielius, within reach of our fleet at Ixtlar. Attack the system, destroy the Rebel fleet, and prepare to seize the planet.
+TEXT_CONQUEST_GCW_KAIKIELIUS_CONQUERED,Lord Vader: Kaikielius is under Imperial control. Establish a secure presence and prepare for our next campaign objective.
+TEXT_CONQUEST_GCW_KAIKIELIUS_GROUND_ORDER,Lord Vader: Rebel high command is on the surface. Find their command element and destroy it. Do not let them escape.
+TEXT_CONQUEST_GCW_KAIKIELIUS_SPACE_ORDER,Lord Vader: The Rebel fleet is engaging us at Kaikielius. Destroy it, then launch a ground assault to take the planet.
 TEXT_CONQUEST_GOVERNMENT_EOTH_ALLIED_SUPPORT_AVAILABLE,Chiss Aristocra: [The seed of Mitth'raw'nuruodo's project has grown most admirably. So much so that the Ascendancy is willing to more directly support your frontier defenses now.]\n[Phalanx Defence Unlocked]
 TEXT_CONQUEST_GOVERNMENT_EOTH_ARALANI_AVAILABLE,Ar'alani: The time for passivity is over. To secure the future of the Chiss, I will follow Mitth'raw'nuruodo's example and take the fight directly to those who threaten us. [Ar'alani has joined your forces]
 TEXT_CONQUEST_GOVERNMENT_EOTH_BAOMU_AVAILABLE,[Baomu Fleet Tender Unlocked]
@@ -1472,7 +1476,6 @@ TEXT_CONQUEST_THRAWN_TAKE_WAYLAND,Thrawn: Wayland has exceeded our hopes. It not
 TEXT_CONQUEST_WARLORDS_GE_INTRO_PESTAGE,Sate Pestage: The Rebels have been making inroads on our territory, and some of our own commanders have decided to abandon their duties, though they claim otherwise. I leave it to you to reunite my Empire. The Warlord filth are no different from the Rebels. Ensure the Empire is victorious on all fronts.
 TEXT_CONQUEST_WARLORDS_NR_INTRO_MOTHMA,Mon Mothma: The Emperor may be defeated, but our work is far from over. Many systems still remain under Imperial oppressors. Fortunately, the Imperials have begun infighting. We must take advantage of this opportunity.
 TEXT_CONQUEST_YZU_DEEPCORE_NH,Malfkla Yzu: It seems there's a new threat to worry about. Delvardus appears to have scraped together the resources for a Super Star Destroyer... somehow.
-TEXT_CONQUEST_GCW_GE_INTRO,Lord Vader: The Galactic Civil War has begun. Rival factions are moving against Imperial worlds, and the fate of the galaxy will be decided by the campaigns ahead.
 TEXT_CONQUEST_ZSINJ_CSA_INTRO_E1_2,Warlord Zsinj: More urgent matters on my other borders take my attention, but I have full confidence in your ability to handle this theater, commander.
 TEXT_CONQUEST_ZSINJ_HFZ_BREAKUP_NR,Han Solo: Great work kid, we've taken out Zsinj. Don't get too comfortable though, the Imperials have called off the truce and look like they're about ready to start fighting again.
 TEXT_CONQUEST_ZSINJ_HFZ_DEATH,Moff: Unfortunately sir, the death of our leader has sent our forces into disarray. The Corporate Sector has used the confusion to throw off our control. However, the Rebels and Ruling Council have once again begun fighting and ended their own alliance, so hope is not lost.

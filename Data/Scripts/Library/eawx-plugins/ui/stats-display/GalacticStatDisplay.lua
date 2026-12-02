@@ -11,6 +11,10 @@ function GalacticStatDisplay:new(galactic_conquest)
     self.galactic_conquest = galactic_conquest
     self.persistent_damage_library = require("hardpoint-lists/PersistentDamageLibrary")
     self.display_name_library = require("DisplayNameLibrary")
+    self.persistent_damage_types = {}
+    for _, object_name in ipairs(self.persistent_damage_library.GetObjectTypeNames()) do
+        self.persistent_damage_types[string.upper(object_name)] = object_name
+    end
     self.id = string.lower(GlobalValue.Get("MOD_ID"))
 
     local plot_name = StoryUtil.PlayerAgnosticPlots.Galactic
@@ -65,20 +69,79 @@ function GalacticStatDisplay:update()
     self.stat_display_event.Add_Dialog_Text("TEXT_NONE")
     
     self.stat_display_event.Add_Dialog_Text("TEXT_DOCUMENTATION_BODY_SEPARATOR")
-    self.stat_display_event.Add_Dialog_Text("Persistent Damage for Super Star Destroyers:")
+    self.stat_display_event.Add_Dialog_Text("Persistent ship health:")
     self.stat_display_event.Add_Dialog_Text("TEXT_DOCUMENTATION_BODY_SEPARATOR")
-    for object_name, repair_data in pairs(self.persistent_damage_library[1]) do
-        local objects = Find_All_Objects_Of_Type(object_name)
-        if table.getn(objects) > 0 then
-            for _,object in pairs(objects) do
-                local p_owner = object.Get_Owner()
-                if p_owner.Is_Human() then
-                    local unit_globalvalue = object_name.."_"..p_owner.Get_Faction_Name()
-                    local current_health = GlobalValue.Get(unit_globalvalue)
-                    self.stat_display_event.Add_Dialog_Text(self.display_name_library[object_name]..": "..tostring(current_health).."%%")
+    local entries = {}
+    local label_counts = {}
+    for normalized_type_name, object_type_name in pairs(self.persistent_damage_types) do
+        local objects = Find_All_Objects_Of_Type(object_type_name)
+        if objects == nil then
+            objects = {}
+        end
+        if type(objects) ~= "table" then
+            DebugMessage("GalacticStatDisplay: failed to enumerate %s", object_type_name)
+        else
+            for _, object in pairs(objects) do
+                if TestValid(object) then
+                    local owner = object.Get_Owner()
+                    if owner ~= nil and owner.Is_Human() then
+                        local object_id = object.Get_Object_ID()
+                        if object_id ~= nil then
+                            local canonical_type_name = string.upper(object.Get_Type().Get_Name())
+                            local damage_key = self.persistent_damage_library.GetGlobalKey(canonical_type_name, object_id)
+                            local instance_name = object.Get_Name()
+                            local current_health = GlobalValue.Get(damage_key)
+                            local health_text = "100%%"
+
+                            if current_health ~= nil then
+                                if type(current_health) == "number" then
+                                    health_text = tostring(current_health) .. "%%"
+                                else
+                                    DebugMessage("GalacticStatDisplay: invalid ship health value %s", damage_key)
+                                    health_text = "Unknown"
+                                end
+                            end
+
+                            local unit_data = self.persistent_damage_library.GetUnitData(canonical_type_name)
+                            local type_display_name = (unit_data and unit_data.display_name)
+                                or self.display_name_library[canonical_type_name]
+                                or normalized_type_name
+                            local display_name = type_display_name
+                            if type(instance_name) == "string"
+                                and instance_name ~= ""
+                                and instance_name ~= type_display_name
+                                and string.upper(instance_name) ~= canonical_type_name then
+                                display_name = type_display_name .. ", " .. instance_name
+                            end
+
+                            label_counts[display_name] = (label_counts[display_name] or 0) + 1
+                            table.insert(entries, {
+                                label = display_name,
+                                health = health_text,
+                                object_id = object_id
+                            })
+                        else
+                            DebugMessage("GalacticStatDisplay: %s has no galactic object ID", normalized_type_name)
+                        end
+                    end
                 end
             end
         end
+    end
+
+    table.sort(entries, function(first, second)
+        if first.label == second.label then
+            return tostring(first.object_id) < tostring(second.object_id)
+        end
+        return first.label < second.label
+    end)
+
+    for _, entry in ipairs(entries) do
+        local label = entry.label
+        if label_counts[label] > 1 then
+            label = label .. " [" .. tostring(entry.object_id) .. "]"
+        end
+        self.stat_display_event.Add_Dialog_Text(label .. ": " .. entry.health)
     end
     
     self.stat_display_event.Add_Dialog_Text("TEXT_NONE")

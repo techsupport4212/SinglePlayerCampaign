@@ -34,4 +34,49 @@
 		<Story_Tag>Intro_Tag</Story_Tag>
 		<Prereq>GE_Intro_Welcome</Prereq>
 	</Event>
+
+	<Event Name="GE_GCW_Kaikielius_Space_Battle_Started">
+		<Event_Type>STORY_SPACE_TACTICAL</Event_Type>
+		<Event_Param1>Conquests\Tactical\Story_Plots_Tactical_Universal_Space.xml</Event_Param1>
+		<Event_Param2>Kaikielius</Event_Param2>
+		<Reward_Type>MULTIMEDIA</Reward_Type>
+		<Reward_Param1>TEXT_CONQUEST_GCW_KAIKIELIUS_SPACE_ORDER</Reward_Param1>
+		<Reward_Param2>12</Reward_Param2>
+		<Reward_Param9>Vader_Loop</Reward_Param9>
+		<Reward_Param10>0</Reward_Param10>
+		<Prereq>GE_Intro_Welcome</Prereq>
+	</Event>
+
+	<Event Name="GE_GCW_Kaikielius_Space_Battle_Won">
+		<Event_Type>STORY_WIN_BATTLES</Event_Type>
+		<Event_Param1>1</Event_Param1>
+		<Event_Param2>SPACE</Event_Param2>
+		<Event_Param3>FILTER_FRIENDLY_ONLY</Event_Param3>
+		<Event_Param4>Kaikielius</Event_Param4>
+		<Prereq>GE_GCW_Kaikielius_Space_Battle_Started</Prereq>
+	</Event>
+
+	<Event Name="GE_GCW_Kaikielius_Ground_Battle_Started">
+		<Event_Type>STORY_LAND_TACTICAL</Event_Type>
+		<Event_Param1>Conquests\Tactical\Story_Plots_Tactical_Universal_Land.xml</Event_Param1>
+		<Event_Param2>Kaikielius</Event_Param2>
+		<Reward_Type>MULTIMEDIA</Reward_Type>
+		<Reward_Param1>TEXT_CONQUEST_GCW_KAIKIELIUS_GROUND_ORDER</Reward_Param1>
+		<Reward_Param2>12</Reward_Param2>
+		<Reward_Param9>Vader_Loop</Reward_Param9>
+		<Reward_Param10>0</Reward_Param10>
+		<Prereq>GE_GCW_Kaikielius_Space_Battle_Won</Prereq>
+	</Event>
+
+	<Event Name="GE_GCW_Kaikielius_Conquered">
+		<Event_Type>STORY_CONQUER</Event_Type>
+		<Event_Param1>Kaikielius</Event_Param1>
+		<Event_Param3>FILTER_FRIENDLY_ONLY</Event_Param3>
+		<Reward_Type>MULTIMEDIA</Reward_Type>
+		<Reward_Param1>TEXT_CONQUEST_GCW_KAIKIELIUS_CONQUERED</Reward_Param1>
+		<Reward_Param2>12</Reward_Param2>
+		<Reward_Param9>Vader_Loop</Reward_Param9>
+		<Reward_Param10>0</Reward_Param10>
+		<Prereq>GE_GCW_Kaikielius_Ground_Battle_Started</Prereq>
+	</Event>
 </Story>

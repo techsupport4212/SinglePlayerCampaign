@@ -38,6 +38,7 @@ return {
 	"hero-swap",
 	"world-devastator-galactic",
 	"persistent-damage-galactic",
+	"space-object-tracker",
 	"merc-recruitment",
 	"warlord-respawn",
 	"victory-handler",
