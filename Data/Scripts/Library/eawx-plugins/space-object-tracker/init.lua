@@ -1,5 +1,5 @@
 require("deepcore/std/plugintargets")
-local TrackedSpaceUnits = require("eawx-plugins/gcw-space-object-tracker/TrackedSpaceUnits")
+local TrackedSpaceUnits = require("eawx-plugins/space-object-tracker/TrackedSpaceUnits")
 
 return {
 	type = "plugin",

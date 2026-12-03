@@ -69,7 +69,7 @@ function GalacticStatDisplay:update()
     self.stat_display_event.Add_Dialog_Text("TEXT_NONE")
     
     self.stat_display_event.Add_Dialog_Text("TEXT_DOCUMENTATION_BODY_SEPARATOR")
-    self.stat_display_event.Add_Dialog_Text("Persistent ship health:")
+    self.stat_display_event.Add_Dialog_Text("Damaged Ships:")
     self.stat_display_event.Add_Dialog_Text("TEXT_DOCUMENTATION_BODY_SEPARATOR")
     local entries = {}
     local label_counts = {}
@@ -89,37 +89,33 @@ function GalacticStatDisplay:update()
                         if object_id ~= nil then
                             local canonical_type_name = string.upper(object.Get_Type().Get_Name())
                             local damage_key = self.persistent_damage_library.GetGlobalKey(canonical_type_name, object_id)
-                            local instance_name = object.Get_Name()
                             local current_health = GlobalValue.Get(damage_key)
-                            local health_text = "100%%"
 
-                            if current_health ~= nil then
-                                if type(current_health) == "number" then
-                                    health_text = tostring(current_health) .. "%%"
-                                else
-                                    DebugMessage("GalacticStatDisplay: invalid ship health value %s", damage_key)
-                                    health_text = "Unknown"
+                            if current_health ~= nil and type(current_health) ~= "number" then
+                                DebugMessage("GalacticStatDisplay: invalid ship health value %s", damage_key)
+                            elseif type(current_health) == "number" and current_health < 100 then
+                                local instance_name = object.Get_Name()
+                                local health_text = tostring(current_health) .. "%%"
+
+                                local unit_data = self.persistent_damage_library.GetUnitData(canonical_type_name)
+                                local type_display_name = (unit_data and unit_data.display_name)
+                                    or self.display_name_library[canonical_type_name]
+                                    or normalized_type_name
+                                local display_name = type_display_name
+                                if type(instance_name) == "string"
+                                    and instance_name ~= ""
+                                    and instance_name ~= type_display_name
+                                    and string.upper(instance_name) ~= canonical_type_name then
+                                    display_name = type_display_name .. ", " .. instance_name
                                 end
-                            end
 
-                            local unit_data = self.persistent_damage_library.GetUnitData(canonical_type_name)
-                            local type_display_name = (unit_data and unit_data.display_name)
-                                or self.display_name_library[canonical_type_name]
-                                or normalized_type_name
-                            local display_name = type_display_name
-                            if type(instance_name) == "string"
-                                and instance_name ~= ""
-                                and instance_name ~= type_display_name
-                                and string.upper(instance_name) ~= canonical_type_name then
-                                display_name = type_display_name .. ", " .. instance_name
+                                label_counts[display_name] = (label_counts[display_name] or 0) + 1
+                                table.insert(entries, {
+                                    label = display_name,
+                                    health = health_text,
+                                    object_id = object_id
+                                })
                             end
-
-                            label_counts[display_name] = (label_counts[display_name] or 0) + 1
-                            table.insert(entries, {
-                                label = display_name,
-                                health = health_text,
-                                object_id = object_id
-                            })
                         else
                             DebugMessage("GalacticStatDisplay: %s has no galactic object ID", normalized_type_name)
                         end
